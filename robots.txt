@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://benamarouis11-byte.github.io/sitemap.xml
